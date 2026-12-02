@@ -246,11 +246,16 @@ The full invitation is at https://docs.algovoi.co.uk/canonicalisation-substrate#
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **identity** category — [browse the identity category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aidentity).
+
 - [`algovoi-rfc9421-signer`](https://github.com/chopmob-cloud/algovoi-rfc9421-signer): the matching signer, same canonicalisation and test vectors
 - [`algovoi-rfc9421-verifier-go`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier-go): the Go RFC 9421 verifier, byte-parity with Python and TypeScript
 - [`algovoi-rfc9421-verifier-rs`](https://github.com/chopmob-cloud/algovoi-rfc9421-verifier-rs): the Rust RFC 9421 verifier, byte-parity with Python and TypeScript
 - [`algovoi-rfc9421-ecdsa`](https://github.com/chopmob-cloud/algovoi-rfc9421-ecdsa): the pure ECDSA (P-256/P-384) add-on for the verifier
 - [`algovoi-rfc9421-keyid`](https://github.com/chopmob-cloud/algovoi-rfc9421-keyid): the SSRF-guarded keyid resolver for did:key, did:web and HTTPS
+- [`algovoi-delegation-ref`](https://github.com/chopmob-cloud/algovoi-delegation-ref): Open, content-addressed delegation references for AlgoVoi Keystone
+- [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): Conformance vector sets for JCS RFC 8785 canonicalisation across x402, AP2, A2A, MPP receipt anchor sets
+- [`algovoi-journey-ref`](https://github.com/chopmob-cloud/algovoi-journey-ref): Open, content-addressed journey references for AlgoVoi Keystone
 <!-- related:end -->
 
 - [AlgoVoi substrate hub](https://chopmob-cloud.github.io/): the open JCS (RFC 8785) canonicalisation substrate for agentic payments
